@@ -12,7 +12,7 @@ A deterministic, fully offline 1024×1024 illustrated front page for Thursday 3 
 node main.ts
 ```
 
-The entry writes `/output/entry.png` (or `MAKEFUN_OUTPUT_DIR=out node main.ts` for a local render). It requires the bundled Node 22 runtime, fonts, map data, renderer, and dependencies; it does not fetch resources or use machine fonts. The program ships with `@resvg/resvg-wasm` 2.6.2, `d3-geo` 3.1.1, `d3-array` 3.2.4, `topojson-client` 3.1.0, `world-atlas` land-110m 2.0.2 and Adobe Source Serif 4 / Source Sans 3 (SIL OFL 1.1). Third-party license texts are in `licenses/`; the map data is Natural Earth.
+The entry writes `/output/entry.png` (or `MAKEFUN_OUTPUT_DIR=out node main.ts` for a local render). It requires the bundled Node 22 runtime, fonts, map data, renderer, and dependencies; it does not fetch resources or use machine fonts. The program ships with `@resvg/resvg-wasm` 2.6.2, `d3-geo` 3.1.1, `d3-array` 3.2.4, `topojson-client` 3.1.0, `world-atlas` land-110m 2.0.2 and Adobe Source Serif 4 / Source Sans 3 (SIL OFL 1.1). Third-party license texts and the pinned renderer-source notice are in `licenses/`; the map data is Natural Earth.
 
 ## Editorial scope and sources
 
