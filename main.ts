@@ -106,7 +106,9 @@ function drawSmallCard(s,x,y,w,h){
   let a=rect(x,y,w,h,colors.white,colors.rule,3,1);
   a+=rect(x,y,3,h,s.tone==='red'?colors.red:(s.tone==='blue'?colors.blue:colors.gold));
   a+=text(x+8,y+12,`${String(s.id).padStart(2,'0')} · ${s.place}`,6.4,'sans',colors.ink,600);
-  a+=text(x+w-6,y+12,s.date.split(' · ')[0].slice(0,14),5.6,'sans',colors.muted,600,'text-anchor="end"');
+  const dateLabel=(s.id===4||s.id===10)?s.date:s.date.split(' · ')[0].slice(0,14);
+  const dateSize=(s.id===4||s.id===10)?5.2:5.6;
+  a+=text(x+w-6,y+12,dateLabel,dateSize,'sans',colors.muted,600,'text-anchor="end"');
   a+=sceneIcon(s.id,x+5,y+17,w-10,46);
   const heads=fitted(s.headline,Math.floor((w-14)/7.2),2);
   heads.forEach((r,i)=>a+=text(x+7,y+78+i*12,r,8.4,'serif',colors.ink,600));
