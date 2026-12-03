@@ -6,7 +6,7 @@
       "sha256": "ead5f68119c49a9250902e7da303bcb209341bbb8fefe7369a439b48b704658a"
     },
     "fonts/SourceSerif4-Regular.ttf": {"source":"Adobe Source Serif 4.005R", "license":"SIL OFL 1.1", "sha256":"e5a4ee6a3d87bb9024796be390c6771e2a0eb1883dae25effaf57ca01668e24b"},
-    "fonts/SourceSerif4-Semibold.ttf": {"source":"Adobe Source Serif 4.005R", "license":"SIL OFL 1.1", "sha256":"36db62940cb5728b12b1802476dc7fcf4c6c519a7bdd476ba23e4a555fc4655f"},
+    "fonts/SourceSerif4-Semibold.ttf": {"source":"Adobe Source Serif 4.005R", "license":"SIL OFL 1.1", "sha256":"36db62940cb5728b12b1802476dc7fcf4c6c519a7bdd476ba23a4e555fc4655f"},
     "fonts/SourceSans3-Regular.ttf": {"source":"Adobe Source Sans 3.052R", "license":"SIL OFL 1.1", "sha256":"4644c81b86ec9caaa76b634889968ed3c4f4f52f054855933acc7c2b21e53b0f"},
     "fonts/SourceSans3-Semibold.ttf": {"source":"Adobe Source Sans 3.052R", "license":"SIL OFL 1.1", "sha256": "a3f4f8dcf343a8f24dc61951de93f3ba1558b15cd250ba24af8a40e957081b7d"},
     "resvg/index.mjs": {"source":"@resvg/resvg-wasm 2.6.2", "license":"MPL-2.0", "sha256":"10170d02d816f02ec76f9bc095b01d9becf536e7b1e12e5aa616652c84b237a1"},
